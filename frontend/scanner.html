@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neural Vision - Handwriting Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="scanner-body">
+  <header id="header">
+    <div class="header-left">
+      <div class="logo-dot"></div>
+      <span class="logo-text">Neural<span class="accent">Vision</span></span>
+      <span class="header-badge">OCR Scanner</span>
+    </div>
+    <div class="header-right">
+      <a class="nav-link" href="/">Recognizer</a>
+      <div id="status-dot" class="status-dot offline"></div>
+      <span id="status-text" class="status-text">Ready</span>
+    </div>
+  </header>
+
+  <main class="scanner-app">
+    <section class="scanner-panel">
+      <div class="scanner-toolbar">
+        <div>
+          <h1>Handwriting Scanner</h1>
+          <p>Upload a picture, scan it, and get the extracted text.</p>
+        </div>
+        <div class="scanner-actions">
+          <button id="btn-process" class="btn btn-primary" disabled>Scan</button>
+          <button id="btn-clear-scan" class="btn btn-ghost">Clear</button>
+        </div>
+      </div>
+
+      <div class="scanner-grid">
+        <div class="card scanner-upload-card">
+          <div class="card-header">
+            <span class="card-title">Picture</span>
+          </div>
+          <label class="upload-zone" for="scan-file" id="upload-zone">
+            <input id="scan-file" type="file" accept="image/*" />
+            <span class="upload-mark">+</span>
+            <span id="upload-label">Choose image</span>
+          </label>
+        </div>
+
+        <div class="card scanner-output-card">
+          <div class="card-header">
+            <span class="card-title">Extracted Text</span>
+            <span id="scan-meta" class="card-hint"></span>
+          </div>
+          <textarea id="ocr-text" spellcheck="false" placeholder="Extracted text will appear here"></textarea>
+          <div class="scanner-downloads">
+            <button id="btn-copy-text" class="btn btn-outline" disabled>Copy Text</button>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+  </main>
+
+  <!-- Loading Overlay -->
+  <div id="loading-overlay" class="loading-overlay hidden">
+    <div class="loading-container">
+      <div class="loader"></div>
+      <p id="loading-status">Processing image...</p>
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <p id="progress-text" class="progress-text">0%</p>
+    </div>
+  </div>
+
+  <div id="toast-container"></div>
+
+  <script src="scanner.js"></script>
+</body>
+
+</html>

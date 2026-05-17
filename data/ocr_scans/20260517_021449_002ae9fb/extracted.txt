@@ -1,0 +1,5 @@
+OpenCV is the huge open-source Libnany fon the computer vision, machine aning, and. image processing and now it plays a major xole in »eal-time ope-nation which is Veo important in todays systems. By using it, one can process images and videos to identify ob pects, faces, on even handuniting of a human. When it integrated with various Libnanies, such as Numpuy, python is capable of processing the OpenCV annay
+
+S
+
+Stouctune for analysis. To Identify image pattewm and its vanious features we use vector § ce and perform mathematical openations on these peatures,
